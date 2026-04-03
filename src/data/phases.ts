@@ -1,0 +1,92 @@
+import type { PhaseCardProps } from '../components/PhaseCard'
+
+export const phases: PhaseCardProps[] = [
+  {
+    title: 'Phase 1 — Experience Definition',
+    dateRange: 'Week 1–2',
+    focus: 'Define how the product lives on the site',
+    outputs: [
+      'Homepage concept',
+      'Product page blueprint',
+      'Initial UI direction',
+    ],
+    responsibilities: [
+      'Lead: Structure and principles',
+      'Product Marketing: Messaging',
+      'Designers: Layout support',
+    ],
+    dependencies: ['Product positioning alignment'],
+    risks: ['Premature brand decisions'],
+  },
+  {
+    title: 'Phase 2 — Layout + Interaction System',
+    dateRange: 'Week 3',
+    focus: 'Lock structural decisions',
+    outputs: ['Layout system', 'Interaction direction'],
+    responsibilities: ['Lead: System definition'],
+    dependencies: ['Phase 1 alignment'],
+    risks: ['Late layout changes'],
+  },
+  {
+    title: 'Phase 3 — Content Direction',
+    dateRange: 'Week 3–4',
+    focus: 'Define content based on design',
+    outputs: ['Shot list', 'Photography rules', 'Video concepts'],
+    responsibilities: [
+      'Lead: Art direction',
+      'Photo/Video: Feasibility',
+      'Marketing: Messaging alignment',
+    ],
+    dependencies: ['Approved layouts'],
+    risks: ['Generic content'],
+  },
+  {
+    title: 'Phase 4 — Design + Production',
+    dateRange: 'Week 4–6',
+    focus: 'Design and content in parallel',
+    outputs: ['Homepage design', 'Product pages', 'UI system'],
+    responsibilities: [
+      'Lead: Design',
+      'Content team: Production',
+      'E-Com: Validation',
+    ],
+    dependencies: ['Content readiness', 'Platform constraints'],
+    risks: ['Designing around weak assets'],
+  },
+  {
+    title: 'Phase 5 — System Expansion',
+    dateRange: 'Week 6–7',
+    focus: 'Extend design system',
+    outputs: ['Category pages', 'Landing pages', 'Components'],
+    responsibilities: [
+      'Lead: Expansion',
+      'E-Com: Conversion',
+      'Marketing: Messaging',
+    ],
+    dependencies: ['Stable system'],
+    risks: ['Inconsistency'],
+  },
+  {
+    title: 'Phase 6 — Brand Extraction',
+    dateRange: 'Week 7–8',
+    focus: 'Document brand from execution',
+    outputs: [
+      'Typography system',
+      'Color system',
+      'Photography rules',
+      'Voice patterns',
+    ],
+    responsibilities: ['Lead: Documentation'],
+    dependencies: ['Final designs'],
+    risks: ['Reinventing instead of extracting'],
+  },
+  {
+    title: 'Phase 7 — Finalization',
+    dateRange: 'Final Week',
+    focus: 'Prepare for handoff',
+    outputs: ['Final files', 'Dev specs'],
+    responsibilities: ['Lead: Final polish'],
+    dependencies: ['Completed phases'],
+    risks: ['Late-stage changes'],
+  },
+]
